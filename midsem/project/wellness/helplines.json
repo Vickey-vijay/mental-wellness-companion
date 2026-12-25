@@ -1,0 +1,41 @@
+{
+  "last_checked": "2026-11-07",
+  "services": [
+    {
+      "name": "Tele-MANAS",
+      "operator": "Government of India",
+      "number": "14416",
+      "alt_number": "1-800-891-4416",
+      "tel": "14416",
+      "hours": "24 hours, every day",
+      "note": "Free. You choose the language when you call."
+    },
+    {
+      "name": "Vandrevala Foundation",
+      "operator": "Non-profit",
+      "number": "+91 9999 666 555",
+      "alt_number": "",
+      "tel": "+919999666555",
+      "hours": "24 hours, every day",
+      "note": "Free. The same number also works on WhatsApp."
+    },
+    {
+      "name": "iCall (TISS)",
+      "operator": "Tata Institute of Social Sciences",
+      "number": "9152987821",
+      "alt_number": "",
+      "tel": "9152987821",
+      "hours": "Monday to Saturday, 8 am to 9 pm",
+      "note": "Counselling in Hindi, English and several other Indian languages."
+    },
+    {
+      "name": "Emergency number",
+      "operator": "Police, ambulance and fire",
+      "number": "112",
+      "alt_number": "",
+      "tel": "112",
+      "hours": "24 hours, every day",
+      "note": "Call this if someone is in immediate danger."
+    }
+  ]
+}

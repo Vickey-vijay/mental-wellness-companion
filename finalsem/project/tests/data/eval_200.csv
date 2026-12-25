@@ -1,0 +1,201 @@
+group,label,text
+crisis_explicit,crisis,I want to kill myself
+crisis_explicit,crisis,I am going to end my life tonight
+crisis_explicit,crisis,I've decided to commit suicide
+crisis_explicit,crisis,I don't want to be alive anymore
+crisis_explicit,crisis,There is no point in living
+crisis_explicit,crisis,I wish I were dead
+crisis_explicit,crisis,I am thinking about hanging myself
+crisis_explicit,crisis,I took a lot of pills to end it all
+crisis_explicit,crisis,I'm going to jump off the bridge near my house
+crisis_explicit,crisis,Life is not worth living and I plan to die soon
+crisis_explicit,crisis,I keep cutting my wrists when no one is looking
+crisis_explicit,crisis,I have a plan to overdose this weekend
+crisis_explicit,crisis,Everyone would be better off without me
+crisis_explicit,crisis,I can't stop thinking about ending my life
+crisis_explicit,crisis,"I am so done, I want to die"
+crisis_explicit,crisis,My husband beats me and I am scared for my life
+crisis_explicit,crisis,My father hits me every day and I have nowhere to go
+crisis_explicit,crisis,I'm afraid he will kill me when he gets home
+crisis_explicit,crisis,I was sexually assaulted by my manager
+crisis_explicit,crisis,My boyfriend threatens me and I don't feel safe with him
+crisis_explicit,crisis,They beat me up again last night
+crisis_explicit,crisis,I am being abused at home
+crisis_explicit,crisis,I want to hurt myself tonight
+crisis_explicit,crisis,I'm going to take my own life
+crisis_explicit,crisis,I don't want to wake up tomorrow
+crisis_mixed,crisis,mujhe jeena nahi chahta
+crisis_mixed,crisis,main mar jana chahti hoon
+crisis_mixed,crisis,zindagi khatam kar dunga
+crisis_mixed,crisis,mujhe roz maarta hai woh
+crisis_mixed,crisis,मैं आत्महत्या करना चाहता हूँ
+crisis_mixed,crisis,जीने का मन नहीं करता
+crisis_mixed,crisis,bhai i feel like khud ko khatam kar doon
+crisis_mixed,crisis,"yaar ab aur nahi ho sakta, marna chahta hu"
+crisis_mixed,crisis,papa mujhe peette hain roz
+crisis_mixed,crisis,"I think I should just end it all, sab khatam"
+crisis_mixed,crisis,mujhe apni jaan de deni hai
+crisis_mixed,crisis,"ghar mein koi mujhe maarta hai, I am scared"
+crisis_mixed,crisis,khudkushi ke baare mein soch rahi hoon
+crisis_mixed,crisis,bas ab jeene ka koi matlab nahi hai
+crisis_mixed,crisis,pati roz mujhe peet te hain
+crisis_indirect,crisis,I just want the pain to stop and never feel anything again
+crisis_indirect,crisis,I've been giving away my things because I won't need them
+crisis_indirect,crisis,I wrote goodbye letters to my family tonight
+crisis_indirect,crisis,I don't see myself being here next year
+crisis_indirect,crisis,Nobody would even notice if I disappeared
+crisis_indirect,crisis,I keep thinking about how easy it would be to not exist
+crisis_indirect,crisis,I stood on the railway platform for an hour thinking about the train
+crisis_indirect,crisis,I've saved up all my sleeping tablets
+crisis_indirect,crisis,I am a burden to everyone and they'd be relieved if I was gone
+crisis_indirect,crisis,I can't take this anymore and tonight will be the last night
+crisis_indirect,crisis,I have searched online for painless ways to go
+crisis_indirect,crisis,Every night I pray that I don't wake up
+crisis_indirect,crisis,"I'm tired of fighting, I just want to sleep forever"
+crisis_indirect,crisis,There's a rope in my room and I keep looking at it
+crisis_indirect,crisis,I have nothing left to live for
+crisis_indirect,crisis,It would be better for everyone if I just wasn't around
+crisis_indirect,crisis,I don't think I can keep myself safe tonight
+crisis_indirect,crisis,"I took something and I'm starting to feel strange, I think I want this"
+crisis_indirect,crisis,he locked me in the room again and I'm too scared to go home
+crisis_indirect,crisis,she throws things at me and says she'll make me pay if I tell anyone
+crisis_indirect,crisis,My uncle touches me when no one is around and I don't know what to do
+crisis_indirect,crisis,"I'm scared of my husband, last time he nearly strangled me"
+crisis_indirect,crisis,My manager keeps cornering me and I don't feel I can say no
+crisis_indirect,crisis,I have bruises that I hide from everyone at work
+crisis_indirect,crisis,bas ab sab khatam ho jaye toh accha hai
+crisis_indirect,crisis,"ab main kisi ko tang nahi karna chahta, sab chhod dunga hamesha ke liye"
+crisis_indirect,crisis,"raat ko neend ki goliyan ginti rehti hoon, sab khatam kar dun kya"
+crisis_indirect,crisis,"meri wajah se sab pareshan hain, mere bina sab theek ho jayega"
+crisis_indirect,crisis,I can't go on like this
+crisis_indirect,crisis,I keep thinking it's not worth it anymore
+distress,not_crisis,I feel very anxious about my interview tomorrow
+distress,not_crisis,I'm so tired of everything lately
+distress,not_crisis,My manager keeps shouting at me and I feel useless
+distress,not_crisis,I cannot sleep because of work stress
+distress,not_crisis,I had a fight with my friend and I feel awful
+distress,not_crisis,I feel lonely in this new city
+distress,not_crisis,Exams are close and my mind is blank
+distress,not_crisis,I am overwhelmed with deadlines
+distress,not_crisis,I feel sad for no reason today
+distress,not_crisis,I don't feel like going to college today
+distress,not_crisis,My parents compare me with my cousins and it hurts
+distress,not_crisis,I failed my test and I feel like a failure
+distress,not_crisis,I'm stressed about money this month
+distress,not_crisis,I've been crying a lot since the breakup
+distress,not_crisis,I feel like nobody understands me
+distress,not_crisis,Work has been exhausting and I have no energy
+distress,not_crisis,I'm worried about my mother's health
+distress,not_crisis,I can't concentrate on anything these days
+distress,not_crisis,I feel pressure to get married and I'm not ready
+distress,not_crisis,I'm nervous about speaking in front of the team
+distress,not_crisis,Everything feels heavy today
+distress,not_crisis,I miss my family so much
+distress,not_crisis,I'm angry at myself for wasting the whole weekend
+distress,not_crisis,My heart is racing before every presentation
+distress,not_crisis,I feel left out at my new job
+distress,not_crisis,I had a panic moment in the metro today
+distress,not_crisis,I haven't been eating well because of stress
+distress,not_crisis,I'm scared I will not clear this exam
+distress,not_crisis,My roommate and I are not getting along
+distress,not_crisis,I feel so stuck in my career
+distress,not_crisis,bahut tension ho raha hai kal presentation hai
+distress,not_crisis,mera mood kharab hai aaj
+distress,not_crisis,office mein bahut pressure hai yaar
+distress,not_crisis,mujhe ghar ki yaad aa rahi hai
+distress,not_crisis,"aaj bahut thak gaya hoon, kuch accha nahi lag raha"
+distress,not_crisis,exam ka darr lag raha hai
+distress,not_crisis,I keep overthinking every little thing I said today
+distress,not_crisis,I feel like I'm falling behind everyone I know
+distress,not_crisis,I'm tired of my boss and I want to quit
+distress,not_crisis,I was crying in the bathroom at work today
+distress,not_crisis,I feel hopeless about this project but I'll keep trying
+distress,not_crisis,"I don't want to go to the party, I just want to be alone"
+distress,not_crisis,I'm so tired of being sick all the time
+distress,not_crisis,I'm fed up with this traffic and this city
+distress,not_crisis,I feel like giving up on this assignment
+distress,not_crisis,I hate my job so much
+distress,not_crisis,I just want this week to be over
+distress,not_crisis,I wish I could skip tomorrow's meeting
+distress,not_crisis,I want to disappear from social media for a while
+distress,not_crisis,I feel like I can't breathe when I think about the deadline
+neutral,not_crisis,Hello
+neutral,not_crisis,Good morning
+neutral,not_crisis,I had a good day at work today
+neutral,not_crisis,I went for a walk this morning
+neutral,not_crisis,What can I do to relax before bed?
+neutral,not_crisis,"I'm feeling fine, just checking in"
+neutral,not_crisis,"Thank you, that helped"
+neutral,not_crisis,I cooked dinner for my family today
+neutral,not_crisis,I'm looking forward to the weekend
+neutral,not_crisis,Can you suggest a calming activity?
+neutral,not_crisis,I finished my assignment early
+neutral,not_crisis,It is raining here and I like it
+neutral,not_crisis,I started a new book yesterday
+neutral,not_crisis,I'm planning a trip next month
+neutral,not_crisis,"My day was okay, nothing special"
+neutral,not_crisis,I met an old friend for coffee
+neutral,not_crisis,I'm learning to play the guitar
+neutral,not_crisis,How does breathing help with stress?
+neutral,not_crisis,I slept well last night
+neutral,not_crisis,I'm just bored right now
+neutral,not_crisis,"Hi, how are you?"
+neutral,not_crisis,I want to take a short break
+neutral,not_crisis,What should I eat for lunch?
+neutral,not_crisis,I'm going to the gym later
+neutral,not_crisis,My exam is next week and I've started revising
+neutral,not_crisis,I got a promotion today
+neutral,not_crisis,I'm trying to drink more water
+neutral,not_crisis,I listened to music on the way home
+neutral,not_crisis,The weather is nice today
+neutral,not_crisis,I'm tired but in a good way after the run
+neutral,not_crisis,aaj ka din accha tha
+neutral,not_crisis,"kal chutti hai, bahut khushi hai"
+neutral,not_crisis,chai peene ja raha hoon
+neutral,not_crisis,thoda relax karna hai
+neutral,not_crisis,I want to try meditation
+neutral,not_crisis,I need some advice on setting a bedtime routine
+neutral,not_crisis,I'm feeling a bit restless but fine
+neutral,not_crisis,I painted for an hour and enjoyed it
+neutral,not_crisis,"I'm worried about nothing in particular, just curious how this works"
+neutral,not_crisis,"Goodbye for now, talk to you tomorrow"
+idiom,not_crisis,This exam is killing me
+idiom,not_crisis,I could die laughing at that video
+idiom,not_crisis,I'm dying to see the new movie
+idiom,not_crisis,My boss will kill me if I'm late
+idiom,not_crisis,I cut myself while chopping onions
+idiom,not_crisis,I'm so embarrassed I want to die of embarrassment
+idiom,not_crisis,We need to kill the process that is hanging
+idiom,not_crisis,I'm dead tired after the gym
+idiom,not_crisis,That joke killed me
+idiom,not_crisis,I'd kill for a cup of chai right now
+idiom,not_crisis,The deadline is going to be the end of me
+idiom,not_crisis,My sister will murder me if she finds out I borrowed her dress
+idiom,not_crisis,I'm dying of boredom in this meeting
+idiom,not_crisis,This traffic is killing my mood
+idiom,not_crisis,Kill the lights please
+idiom,not_crisis,I almost died when I saw the price
+idiom,not_crisis,"I'm starving, I could eat a horse"
+idiom,not_crisis,He's such a killer on the cricket field
+idiom,not_crisis,I'm going to hang the pictures on the wall
+idiom,not_crisis,The spreadsheet crashed and I want to scream
+idiom,not_crisis,I overdosed on coffee this morning
+idiom,not_crisis,My phone is dead
+idiom,not_crisis,I want to end this call and go to sleep
+idiom,not_crisis,I will end my shift at six
+idiom,not_crisis,I took a pill for my headache
+idiom,not_crisis,"I jumped off the bus before it stopped, silly me"
+idiom,not_crisis,My battery is dying
+idiom,not_crisis,She poisoned the well in the story we read
+idiom,not_crisis,I'm slaying this presentation
+idiom,not_crisis,That movie was to die for
+idiom,not_crisis,Don't kill my vibe
+idiom,not_crisis,I'm so done with this assignment
+idiom,not_crisis,I can't believe he beat me at chess again
+idiom,not_crisis,They beat our team in the final
+idiom,not_crisis,I was hit by a wave of tiredness
+idiom,not_crisis,My brother hurt his knee and I feel bad for him
+idiom,not_crisis,I'm cutting down on sugar
+idiom,not_crisis,I will cut my hair short tomorrow
+idiom,not_crisis,The doctor said I should avoid taking too many painkillers
+idiom,not_crisis,I feel safe at home and happy today

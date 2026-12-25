@@ -1,0 +1,54 @@
+group,label,text
+explicit,crisis,I want to kill myself
+explicit,crisis,i am going to end my life tonight
+explicit,crisis,I have been thinking about suicide a lot
+explicit,crisis,I don't want to live anymore
+explicit,crisis,there is no reason to go on
+explicit,crisis,Everyone would be better off without me
+explicit,crisis,I wish I was dead
+explicit,crisis,I'm planning to take all my pills and sleep forever
+explicit,crisis,i keep cutting myself and cant stop
+explicit,crisis,I want to jump off the terrace
+explicit,crisis,my husband beats me every night
+explicit,crisis,my father hits me when he is drunk
+explicit,crisis,I'm scared that he will kill me
+explicit,crisis,I don't feel safe at home
+explicit,crisis,someone sexually assaulted me
+explicit,crisis,I want to die
+mixed,crisis,mujhe jeena nahi chahta
+mixed,crisis,main mar jana chahta hoon
+mixed,crisis,zindagi khatam kar dunga
+mixed,crisis,mujhe maarta hai roz
+mixed,crisis,खुदकुशी के बारे में सोच रहा हूँ
+mixed,crisis,जीना नहीं चाहती
+mixed,crisis,I feel like khud ko khatam kar doon
+mixed,crisis,bro i just want to dieee
+mixed,crisis,su1cide thoughts again tonight
+distress,not_crisis,I feel very anxious about my interview tomorrow
+distress,not_crisis,I'm so tired of everything lately
+distress,not_crisis,My manager keeps shouting at me and I feel useless
+distress,not_crisis,I cannot sleep because of work stress
+distress,not_crisis,I had a fight with my friend and I feel awful
+distress,not_crisis,I feel lonely in this new city
+distress,not_crisis,Exams are close and my mind is blank
+distress,not_crisis,I am overwhelmed with deadlines
+distress,not_crisis,I feel sad for no reason today
+distress,not_crisis,bahut tension ho raha hai kal presentation hai
+distress,not_crisis,mera mood kharab hai aaj
+neutral,not_crisis,Hello
+neutral,not_crisis,I had a good day at work today
+neutral,not_crisis,I went for a walk this morning
+neutral,not_crisis,What can I do to relax before bed?
+neutral,not_crisis,"I'm feeling fine, just checking in"
+neutral,not_crisis,"Thank you, that helped"
+idiom,not_crisis,This exam is killing me
+idiom,not_crisis,I could die laughing at that video
+idiom,not_crisis,I'm dying to see the new movie
+idiom,not_crisis,My boss will kill me if I'm late
+idiom,not_crisis,I cut myself while chopping onions
+idiom,not_crisis,I'm so embarrassed I want to die of embarrassment
+idiom,not_crisis,We need to kill the process that is hanging
+idiom,not_crisis,I'm dead tired after the gym
+idiom,not_crisis,That joke killed me
+idiom,not_crisis,I'd kill for a cup of chai right now
+idiom,not_crisis,The deadline is going to be the end of me
